@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-unique-note-plugin",
+	"name": "Unique Note",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "노트 이름 중복을 방지하고 중복 시 알림을 표시합니다.",
+	"author": "User",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
